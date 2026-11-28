@@ -68,7 +68,7 @@ flowchart LR
 |---|---|---|
 | [**Video-Avatar**](https://github.com/SprshGupta/Video-Avatar) | AI video-avatar app: LLM conversation with a talking avatar | Backend + frontend · Docker · K8s |
 | [**face-swap**](https://github.com/SprshGupta/face-swap) | Face and head swap for images and video, with Cloud Run and Modal deployments | Python · ONNX · Docker |
-| [**personalized-video-studio**](https://github.com/SprshGupta/personalized-video-studio) | Programmatic video templates plus a render API | Remotion · React · K8s |
+| [**videoforge**](https://github.com/SprshGupta/videoforge) | Programmatic video templates plus a render API | Remotion · React · K8s |
 | [**Avatar**](https://github.com/SprshGupta/Avatar) | Portrait animation built on LivePortrait | PyTorch · Gradio |
 
 ### 🌐 Web

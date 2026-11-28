@@ -134,21 +134,6 @@ I'm a Data Scientist with 2+ years of experience (including my internship) in **
 
 ---
 
-## 📜 Certifications
-
-<details>
-<summary><b>View certifications</b></summary>
-<br/>
-
-- 🦜 **LangChain:** Develop LLM Powered Applications (Udemy)
-- 🕸️ **LangGraph:** Develop LLM Powered AI Agents (Udemy)
-- 🐍 **Python for Data Science and Machine Learning** (Udemy)
-- 🤖 **Machine Learning A-Z:** AI, Python & R + ChatGPT Prize (Udemy)
-
-</details>
-
----
-
 <p align="center">
   <i>Always happy to talk about Voice AI, LLM agents and speech models, so feel free to reach out!</i>
 </p>

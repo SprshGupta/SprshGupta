@@ -1,18 +1,20 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sparsh%20Gupta&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Data%20Scientist%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Voice%20AI&descSize=18&descAlignY=58" alt="Sparsh Gupta"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:7F00FF,100:00C6FF&text=Sparsh%20Gupta&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Data%20Scientist%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Voice%20AI&descSize=18&descAlignY=66&animation=fadeIn" alt="Sparsh Gupta"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=640&lines=Real-time+Voice+AI+for+two+major+airlines;Streaming+ASR+%E2%86%92+LLM+%E2%86%92+TTS+with+function+calling;Fine-tuning+STT%2C+TTS+%26+SLMs+(LoRA+%2F+PEFT);Serving+70B+LLMs+on+H200s+with+vLLM" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=640&lines=Real-time+Voice+AI+for+two+major+airlines;Streaming+ASR+%E2%86%92+LLM+%E2%86%92+TTS+with+function+calling;Fine-tuning+STT%2C+TTS+%26+SLMs+(LoRA+%2F+PEFT);Serving+70B+LLMs+on+H200s+with+vLLM" alt="Typing intro"/>
 </p>
 
 <p align="center">
   <a href="http://linkedin.com/in/sparsh-gupta-a0bb5b231"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://my-portfolio-seven-ruddy-j7gmt3f5lx.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:sparsh2580@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Gurugram,%20India-2c5364?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+  <a href="mailto:sparsh2580@gmail.com"><img src="https://img.shields.io/badge/sparsh2580@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Gurugram,%20India-5B2EFF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
 </p>
+
+<p align="center">📫 <b>sparsh2580@gmail.com</b></p>
 
 ---
 
@@ -50,16 +52,25 @@ sparsh = {
 
 ## 🎙️ How My Voice Agents Work
 
-```mermaid
-flowchart LR
-    U(["📞 Caller"]) --> T["Telephony<br/>SIP · LiveKit · Genesys"]
-    T --> V["VAD +<br/>turn detection"]
-    V --> A["Streaming ASR<br/>fine-tuned STT"]
-    A --> L["LLM agent<br/>function calling"]
-    L <--> API[("Airline APIs<br/>PNR · flights · FAQ")]
-    L --> S["Streaming TTS<br/>fine-tuned voices"]
-    S --> T
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/📞%20Caller-1F1F1F?style=for-the-badge"/>
+  ➜
+  <img src="https://img.shields.io/badge/Telephony-SIP%20·%20LiveKit%20·%20Genesys-5B2EFF?style=for-the-badge"/>
+  ➜
+  <img src="https://img.shields.io/badge/VAD-Turn%20Detection-6A3BFF?style=for-the-badge"/>
+  <br/><br/>
+  ➜
+  <img src="https://img.shields.io/badge/Streaming%20ASR-Fine--tuned%20STT-4F6BFF?style=for-the-badge"/>
+  ➜
+  <img src="https://img.shields.io/badge/LLM%20Agent-Function%20Calling-3B82F6?style=for-the-badge"/>
+  ⇄
+  <img src="https://img.shields.io/badge/Airline%20APIs-PNR%20·%20Flights%20·%20FAQ-1E9BFF?style=for-the-badge"/>
+  <br/><br/>
+  ➜
+  <img src="https://img.shields.io/badge/Streaming%20TTS-Fine--tuned%20Voices-00B4FF?style=for-the-badge"/>
+  ➜
+  <img src="https://img.shields.io/badge/🔊%20Reply-~600%20ms-00C6FF?style=for-the-badge"/>
+</p>
 
 ---
 
@@ -176,5 +187,5 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:00C6FF,100:7F00FF&height=60&section=footer" alt="footer"/>
 </p>

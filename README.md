@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Data Scientist at Whilter.AI** in Gurugram, with **2+ years** across **Generative AI, Voice AI and Machine Learning**. I like taking an idea from the first notebook all the way to a system real customers rely on every day, and owning it end to end: the model, the pipeline and the infrastructure it runs on.
+I'm a **Data Scientist at Whilter.AI** in Gurugram, with **2+ years** across **Generative AI, Voice AI and Machine Learning**. I build production AI: real-time voice agents, fine-tuned speech and language models, and LLMs served on GPUs at scale.
 
 My biggest work so far is **real-time voice AI for two major airlines**. These agents pick up live customer calls, talk in English and Hindi, look up bookings, flight status, baggage and refunds through tool calls, and hand over to a human agent when needed. In production they handle **500+ concurrent calls** and **20,000+ conversations a day**, replying in about **600 ms**.
 

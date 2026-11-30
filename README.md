@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=680&lines=Voice+AI+in+production+for+IndiGo+%26+Saudia+Airlines;500%2B+concurrent+calls+%C2%B7+20K%2B+conversations+a+day;Streaming+ASR+%E2%86%92+LLM+%E2%86%92+TTS+with+function+calling;Fine-tuning+STT%2C+TTS+%26+SLMs+%C2%B7+serving+70B+LLMs+on+H200" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=680&lines=Voice+AI+in+production+for+airlines;500%2B+concurrent+calls+%C2%B7+20K%2B+conversations+a+day;Streaming+ASR+%E2%86%92+LLM+%E2%86%92+TTS+with+function+calling;Fine-tuning+STT%2C+TTS+%26+SLMs+%C2%B7+serving+70B+LLMs+on+H200" alt=""/>
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 I'm a **Data Scientist at Whilter.AI** with **2+ years** in **Generative AI, Agentic AI, Voice AI and Machine Learning**. I take AI from the first notebook to systems real customers use every day.
 
-My biggest work so far: the **real-time voice agents that answer customer calls for <ins>IndiGo</ins> and <ins>Saudia Airlines</ins>**, built end to end from the speech models down to the telephony and GPU infrastructure.
+My biggest work so far: the **real-time voice agents that answer customer calls for two major airlines**, built end to end from the speech models down to the telephony and GPU infrastructure.
 
 - 🛫 **Voice AI**: real-time voice agents that answer live phone calls end to end. Streaming ASR → LLM → TTS with function calling, VAD, semantic turn detection and barge-in, multilingual (English and Hindi) conversations, SIP / Genesys / LiveKit telephony, and smooth hand-off to human agents.
 - 🤖 **Agentic AI & RAG**: LLM agents that plan, call tools and APIs, and hand off between steps (LangGraph, function calling). Multimodal document intelligence with Vision-Language Models, hybrid retrieval (BM25 + dense vectors) with reranking, and assistants on Microsoft Teams and WhatsApp.
@@ -33,7 +33,7 @@ My biggest work so far: the **real-time voice agents that answer customer calls 
 ```python
 sparsh = {
     "role":      "Data Scientist @ Whilter.AI",
-    "flagship":  ["IndiGo Airlines voice AI", "Saudia Airlines voice AI"],
+    "flagship":  "real-time voice agents for airlines",
     "focus":     ["Voice AI", "Agentic AI", "LLM / SLM fine-tuning", "RAG"],
     "serving":   "70B LLM on NVIDIA H200 with vLLM",
     "education": "B.Tech CSE, Galgotias University (2021–2025), CGPA 8.57",
@@ -45,13 +45,13 @@ sparsh = {
 
 ## ✈️ Flagship Work: Airline Voice AI
 
-Real-time voice agents in production for **IndiGo** and **Saudia Airlines**, handling **500+ concurrent calls** and **20,000+ conversations a day** at about **600 ms** from the caller finishing to the agent replying.
+Real-time voice agents in production for **two major airlines**, handling **500+ concurrent calls** and **20,000+ conversations a day** at about **600 ms** from the caller finishing to the agent replying.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>IndiGo Airlines</h3>
-      Bilingual (English / Hindi) voice agent for IndiGo's contact centre, answering live calls over Genesys AudioHook.
+      <h3>Airline contact-centre agent</h3>
+      Bilingual (English / Hindi) voice agent for an airline's contact centre, answering live calls over Genesys AudioHook.
       <ul>
         <li>Identifies the caller and pre-fetches their bookings</li>
         <li>Verifies the PNR and last name, then answers booking, flight-status, baggage and refund questions with tool calls</li>
@@ -60,8 +60,8 @@ Real-time voice agents in production for **IndiGo** and **Saudia Airlines**, han
       <sub>Genesys AudioHook · Realtime model · Pipecat · FastAPI · Redis · Kafka</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>Saudia Airlines</h3>
-      Multilingual voice agent for Saudia's customer support, built as a real-time pipeline that listens, reasons and replies on live calls.
+      <h3>Airline customer-support agent</h3>
+      Multilingual voice agent for an airline's customer support, built as a real-time pipeline that listens, reasons and replies on live calls.
       <ul>
         <li>Streaming ASR → LLM → TTS with function calling into airline systems</li>
         <li>Fine-tuned speech models for natural, multilingual replies</li>
@@ -86,7 +86,7 @@ Real-time voice agents in production for **IndiGo** and **Saudia Airlines**, han
 
 **Data Scientist · Whilter.AI** · *Gurugram · Jul 2024 – Present*
 
-- 🛫 Architected and deployed **multilingual Voice AI for <ins>IndiGo</ins> and <ins>Saudia Airlines</ins>**: 500+ concurrent calls and 20,000+ daily conversations at about **600 ms** latency.
+- 🛫 Architected and deployed **multilingual Voice AI for two major airlines**: 500+ concurrent calls and 20,000+ daily conversations at about **600 ms** latency.
 - 🗣️ Fine-tuned multilingual **STT and TTS** models; engineered real-time pipelines that integrate **VAD, LLMs, tool calling and telephony**.
 - ⚡ Deployed and optimized a **70B open-source LLM on NVIDIA H200** GPUs with **vLLM** (throughput, GPU memory, scalable serving).
 - 📄 Built enterprise **RAG, Agentic AI and VLM** solutions for document intelligence and conversational workflows across **Microsoft Teams and WhatsApp**.

@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:7F00FF,100:00C6FF&text=Sparsh%20Gupta&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Data%20Scientist%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Voice%20AI&descSize=18&descAlignY=66" alt="Sparsh Gupta"/>
+  <img src="assets/banner.svg" alt="Sparsh Gupta, Data Scientist, Generative AI, Voice AI" width="100%"/>
 </p>
 
 <p align="center">
@@ -191,5 +191,5 @@ Real-time voice agents in production for **IndiGo** and **Saudia Airlines**, han
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:00C6FF,100:7F00FF&height=60&section=footer" alt="footer"/>
+  <img src="assets/footer.svg" alt="" width="100%"/>
 </p>

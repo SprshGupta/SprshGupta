@@ -1,17 +1,17 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:7F00FF,100:00C6FF&text=Sparsh%20Gupta&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Data%20Scientist%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Voice%20AI&descSize=18&descAlignY=66&animation=fadeIn" alt="Sparsh Gupta"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:121212,100:3A3A3A&text=Sparsh%20Gupta&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Data%20Scientist%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Voice%20AI&descSize=18&descAlignY=66&animation=fadeIn" alt="Sparsh Gupta"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=680&lines=Voice+AI+in+production+for+IndiGo+%26+Saudia+Airlines;500%2B+concurrent+calls+%C2%B7+20K%2B+conversations+a+day;Streaming+ASR+%E2%86%92+LLM+%E2%86%92+TTS+with+function+calling;Fine-tuning+STT%2C+TTS+%26+SLMs+%C2%B7+serving+70B+LLMs+on+H200" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=FF6B4A&center=true&vCenter=true&width=680&lines=Voice+AI+in+production+for+IndiGo+%26+Saudia+Airlines;500%2B+concurrent+calls+%C2%B7+20K%2B+conversations+a+day;Streaming+ASR+%E2%86%92+LLM+%E2%86%92+TTS+with+function+calling;Fine-tuning+STT%2C+TTS+%26+SLMs+%C2%B7+serving+70B+LLMs+on+H200" alt="Typing intro"/>
 </p>
 
 <p align="center">
   <a href="http://linkedin.com/in/sparsh-gupta-a0bb5b231"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://my-portfolio-seven-ruddy-j7gmt3f5lx.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="mailto:sparsh2580@gmail.com"><img src="https://img.shields.io/badge/sparsh2580@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Gurugram,%20India-5B2EFF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+  <img src="https://img.shields.io/badge/Gurugram,%20India-333333?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
 </p>
 
 <p align="center">📫 <b>sparsh2580@gmail.com</b></p>
@@ -24,10 +24,28 @@ I'm a **Data Scientist at Whilter.AI** with **2+ years** in **Generative AI, Age
 
 My biggest work so far: the **real-time voice agents that answer customer calls for <ins>IndiGo</ins> and <ins>Saudia Airlines</ins>**, built end to end from the speech models down to the telephony and GPU infrastructure.
 
-- 🛫 **Voice AI**: streaming ASR → LLM → TTS with function calling, VAD and turn detection, SIP / Genesys telephony
-- 🤖 **Agentic AI & RAG**: tool-calling agents, multimodal document intelligence with VLMs, hybrid retrieval
-- 🧪 **Fine-tuning**: multilingual STT and TTS, domain SLMs with LoRA / QLoRA / PEFT
-- ⚡ **Serving**: a 70B open-source LLM on NVIDIA H200 GPUs with vLLM
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛫 Voice AI</h3>
+      Streaming ASR → LLM → TTS with function calling, VAD and turn detection, SIP / Genesys telephony
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 Agentic AI &amp; RAG</h3>
+      Tool-calling agents, multimodal document intelligence with VLMs, hybrid retrieval
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧪 Fine-tuning</h3>
+      Multilingual STT and TTS, domain SLMs with LoRA / QLoRA / PEFT
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ Serving</h3>
+      A 70B open-source LLM on NVIDIA H200 GPUs with vLLM
+    </td>
+  </tr>
+</table>
 
 ```python
 sparsh = {
@@ -190,5 +208,5 @@ Real-time voice agents in production for **IndiGo** and **Saudia Airlines**, han
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:00C6FF,100:7F00FF&height=60&section=footer" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:3A3A3A,100:121212&height=60&section=footer" alt="footer"/>
 </p>

@@ -71,19 +71,13 @@ Real-time voice agents in production for **IndiGo** and **Saudia Airlines**, han
   </tr>
 </table>
 
-### How the IndiGo agent works
+### How the airline agent works
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/indigo-voicebot-dark.svg">
-  <img src="assets/indigo-voicebot-light.svg" alt="IndiGo voice agent architecture: caller, Genesys Cloud, voice server, realtime speech model, tools, hand-off, monitoring and post-call steps" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/airline-agent-dark.svg">
+  <img src="assets/airline-agent-light.svg" alt="Airline voice agent architecture: caller, Genesys Cloud, voice server, realtime speech model, tools, hand-off, monitoring and post-call steps" width="100%">
 </picture>
 
-### Call workflow
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/indigo-workflow-dark.svg">
-  <img src="assets/indigo-workflow-light.svg" alt="IndiGo voice agent call workflow: call flags, booking sub-cases, PNR verification, WhatsApp fallback, hand-offs and routing rules" width="100%">
-</picture>
 
 ---
 

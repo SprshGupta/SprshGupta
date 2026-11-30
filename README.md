@@ -24,28 +24,11 @@ I'm a **Data Scientist at Whilter.AI** with **2+ years** in **Generative AI, Age
 
 My biggest work so far: the **real-time voice agents that answer customer calls for <ins>IndiGo</ins> and <ins>Saudia Airlines</ins>**, built end to end from the speech models down to the telephony and GPU infrastructure.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛫 Voice AI</h3>
-      Streaming ASR → LLM → TTS with function calling, VAD and turn detection, SIP / Genesys telephony
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 Agentic AI &amp; RAG</h3>
-      Tool-calling agents, multimodal document intelligence with VLMs, hybrid retrieval
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧪 Fine-tuning</h3>
-      Multilingual STT and TTS, domain SLMs with LoRA / QLoRA / PEFT
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Serving</h3>
-      A 70B open-source LLM on NVIDIA H200 GPUs with vLLM
-    </td>
-  </tr>
-</table>
+- 🛫 **Voice AI**: real-time voice agents that answer live phone calls end to end. Streaming ASR → LLM → TTS with function calling, VAD, semantic turn detection and barge-in, multilingual (English and Hindi) conversations, SIP / Genesys / LiveKit telephony, and smooth hand-off to human agents.
+- 🤖 **Agentic AI & RAG**: LLM agents that plan, call tools and APIs, and hand off between steps (LangGraph, function calling). Multimodal document intelligence with Vision-Language Models, hybrid retrieval (BM25 + dense vectors) with reranking, and assistants on Microsoft Teams and WhatsApp.
+- 🧪 **Fine-tuning**: multilingual STT and TTS models (XTTS v2, F5-TTS, Fish Speech) trained on 100+ hours of curated speech, domain-specific SLMs with LoRA / QLoRA / PEFT, and knowledge distillation from larger LLMs to cut GPU cost in production.
+- ⚡ **Serving at scale**: a 70B open-source LLM on NVIDIA H200 GPUs with vLLM, tuned for throughput and GPU memory. Production voice agents handle 500+ concurrent calls at about 600 ms response time, deployed with Docker and ONNX Runtime.
+- 📊 **Machine Learning**: forecasting, reconciliation and incentive automation for finance, recommender systems and feature engineering with XGBoost / LightGBM, backed by programmatic evaluation and deterministic validation.
 
 ```python
 sparsh = {

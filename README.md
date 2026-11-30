@@ -20,13 +20,7 @@
 
 ## 👨‍💻 About Me
 
-**Data Scientist (2+ years) at Whilter.AI**, focused on **production voice AI and LLM systems**.
-
-- 🚀 Shipped **real-time voice agents for two major airlines**: **500+ concurrent calls**, **20K+ conversations a day**, **~600 ms** replies
-- 🎯 Fine-tune **STT, TTS and domain LLMs** (LoRA / PEFT)
-- ⚡ Serve a **70B open-source LLM on NVIDIA H200** (vLLM)
-
-**What I work on:**
+I'm a **Data Scientist at Whilter.AI**, building production **Voice AI**, **LLM** and **Machine Learning** systems.
 
 - 🛫 **Voice AI**: real-time voice agents that answer live phone calls end to end. Streaming ASR → LLM → TTS with function calling, VAD, semantic turn detection and barge-in, multilingual (English and Hindi) conversations, SIP / Genesys / LiveKit telephony, and smooth hand-off to human agents.
 - 🤖 **Agentic AI & RAG**: LLM agents that plan, call tools and APIs, and hand off between steps (LangGraph, function calling). Multimodal document intelligence with Vision-Language Models, hybrid retrieval (BM25 + dense vectors) with reranking, and assistants on Microsoft Teams and WhatsApp.

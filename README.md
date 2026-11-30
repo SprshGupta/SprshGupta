@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:7F00FF,100:00C6FF&text=Sparsh%20Gupta&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Data%20Scientist%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Voice%20AI&descSize=18&descAlignY=66&animation=fadeIn" alt="Sparsh Gupta"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:7F00FF,100:00C6FF&text=Sparsh%20Gupta&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Data%20Scientist%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Voice%20AI&descSize=18&descAlignY=66" alt="Sparsh Gupta"/>
 </p>
 
 <p align="center">

@@ -75,8 +75,8 @@ Real-time voice agents in production for **IndiGo** and **Saudia Airlines**, han
 ### How the airline agent works
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/airline-agent-dark.svg">
-  <img src="assets/airline-agent-light.svg" alt="Airline voice agent architecture: caller, Genesys Cloud, voice server, realtime speech model, tools, hand-off, monitoring and post-call steps" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/airline-voice-agent-dark.svg">
+  <img src="assets/airline-voice-agent-light.svg" alt="Airline voice agent architecture: caller, Genesys Cloud, voice server, realtime speech model, tools, hand-off, monitoring and post-call steps" width="100%">
 </picture>
 
 

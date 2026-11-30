@@ -20,9 +20,13 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Data Scientist at Whilter.AI** with **2+ years** in **Generative AI, Voice AI and Machine Learning**. I take AI from the first notebook to systems real customers use every day.
+I'm a **Data Scientist at Whilter.AI** in Gurugram, with **2+ years** across **Generative AI, Voice AI and Machine Learning**. I like taking an idea from the first notebook all the way to a system real customers rely on every day, and owning it end to end: the model, the pipeline and the infrastructure it runs on.
 
-My biggest work so far: the **real-time voice agents that answer customer calls for two major airlines**, built end to end from the speech models down to the telephony and GPU infrastructure.
+My biggest work so far is **real-time voice AI for two major airlines**. These agents pick up live customer calls, talk in English and Hindi, look up bookings, flight status, baggage and refunds through tool calls, and hand over to a human agent when needed. In production they handle **500+ concurrent calls** and **20,000+ conversations a day**, replying in about **600 ms**.
+
+Right now I'm going deeper on **fine-tuning and serving**: multilingual speech models, small domain LLMs with LoRA, and large open-source LLMs on H200 GPUs with vLLM.
+
+**What I work on:**
 
 - 🛫 **Voice AI**: real-time voice agents that answer live phone calls end to end. Streaming ASR → LLM → TTS with function calling, VAD, semantic turn detection and barge-in, multilingual (English and Hindi) conversations, SIP / Genesys / LiveKit telephony, and smooth hand-off to human agents.
 - 🤖 **Agentic AI & RAG**: LLM agents that plan, call tools and APIs, and hand off between steps (LangGraph, function calling). Multimodal document intelligence with Vision-Language Models, hybrid retrieval (BM25 + dense vectors) with reranking, and assistants on Microsoft Teams and WhatsApp.

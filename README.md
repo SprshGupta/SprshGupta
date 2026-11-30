@@ -140,7 +140,7 @@ Real-time voice agents in production for **two major airlines**, handling **500+
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🩺 Patient Acuity Scoring</h3>
+      <h3>🩺 Clinical Acuity Prediction System</h3>
       A two-stage ML system that scores how acutely ill patients are from electronic health records. Each encounter becomes a ~987-column feature row, a label-free Stage 1 score is validated against 365-day mortality, and LightGBM models sort patients into five acuity tiers that clinicians review in a web portal.
       <br/><br/>
       <img src="https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square"/> <img src="https://img.shields.io/badge/Azure%20ML-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>

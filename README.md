@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Data Scientist at Whilter.AI**, building production **Voice AI**, **LLM** and **Machine Learning** systems.
+**Data Scientist at Whilter.AI** with **2+ years** of industry experience in **Machine Learning, Generative AI and Voice AI**. Experienced in architecting scalable AI systems, developing intelligent agents and real-time conversational platforms, fine-tuning language and speech models, and optimizing inference for enterprise-grade applications.
 
 - 🛫 **Voice AI**: real-time voice agents that answer live phone calls end to end. Streaming ASR → LLM → TTS with function calling, VAD, semantic turn detection and barge-in, multilingual (English and Hindi) conversations, SIP / Genesys / LiveKit telephony, and smooth hand-off to human agents.
 - 🤖 **Agentic AI & RAG**: LLM agents that plan, call tools and APIs, and hand off between steps (LangGraph, function calling). Multimodal document intelligence with Vision-Language Models, hybrid retrieval (BM25 + dense vectors) with reranking, and assistants on Microsoft Teams and WhatsApp.

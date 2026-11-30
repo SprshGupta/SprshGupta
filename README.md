@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Data Scientist at Whilter.AI** with **2+ years** in **Generative AI, Agentic AI, Voice AI and Machine Learning**. I take AI from the first notebook to systems real customers use every day.
+I'm a **Data Scientist at Whilter.AI** with **2+ years** in **Generative AI, Voice AI and Machine Learning**. I take AI from the first notebook to systems real customers use every day.
 
 My biggest work so far: the **real-time voice agents that answer customer calls for two major airlines**, built end to end from the speech models down to the telephony and GPU infrastructure.
 

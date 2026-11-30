@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:7F00FF,100:00C6FF&text=Sparsh%20Gupta&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Data%20Scientist%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Voice%20AI&descSize=18&descAlignY=66&animation=fadeIn" alt="Sparsh Gupta"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:7F00FF,100:00C6FF&text=Sparsh%20Gupta&fontSize=60&fontColor=ffffff&fontAlignY=42&desc=Data%20Scientist%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Voice%20AI&descSize=18&descAlignY=66&animation=fadeIn" alt="Sparsh Gupta"/>
 </p>
 
 <p align="center">
@@ -44,63 +44,46 @@ sparsh = {
 
 ## ✈️ Flagship Work: Airline Voice AI
 
+Real-time voice agents in production for **IndiGo** and **Saudia Airlines**, handling **500+ concurrent calls** and **20,000+ conversations a day** at about **600 ms** from the caller finishing to the agent replying.
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><img src="https://img.shields.io/badge/IndiGo%20Airlines-001B94?style=for-the-badge&logoColor=white" alt="IndiGo Airlines"/> <img src="https://img.shields.io/badge/live-in%20production-2EA043?style=for-the-badge" alt="In production"/></p>
-      <b>Bilingual voice agent for IndiGo's contact centre.</b> It answers live calls in English and Hindi over a Genesys AudioHook WebSocket and handles real customer tasks end to end:
+      <h3>IndiGo Airlines</h3>
+      Bilingual (English / Hindi) voice agent for IndiGo's contact centre, answering live calls over Genesys AudioHook.
       <ul>
-        <li>PNR verification, booking lookups, baggage and refunds through tool calls</li>
-        <li>Hand-off to a human queue, with hold music while tools run</li>
-        <li>Interruption handling, turn detection and noise suppression</li>
+        <li>Identifies the caller and pre-fetches their bookings</li>
+        <li>Verifies the PNR and last name, then answers booking, flight-status, baggage and refund questions with tool calls</li>
+        <li>Hands off to the right human desk when needed</li>
       </ul>
-      <img src="https://img.shields.io/badge/Genesys%20AudioHook-FF4F1F?style=flat-square"/> <img src="https://img.shields.io/badge/Realtime%20Model-0078D4?style=flat-square"/> <img src="https://img.shields.io/badge/Pipecat-6C47FF?style=flat-square"/>
+      <sub>Genesys AudioHook · Realtime model · Pipecat · FastAPI · Redis · Kafka</sub>
     </td>
     <td width="50%" valign="top">
-      <p><img src="https://img.shields.io/badge/Saudia%20Airlines-006C35?style=for-the-badge&logoColor=white" alt="Saudia Airlines"/> <img src="https://img.shields.io/badge/live-in%20production-2EA043?style=for-the-badge" alt="In production"/></p>
-      <b>Multilingual voice agent for Saudia's customer support.</b> A real-time pipeline that listens, reasons and replies on live calls:
+      <h3>Saudia Airlines</h3>
+      Multilingual voice agent for Saudia's customer support, built as a real-time pipeline that listens, reasons and replies on live calls.
       <ul>
         <li>Streaming ASR → LLM → TTS with function calling into airline systems</li>
         <li>Fine-tuned speech models for natural, multilingual replies</li>
-        <li>Semantic turn detection, DTMF and real-time telephony integration</li>
+        <li>Semantic turn detection, DTMF and telephony integration</li>
       </ul>
-      <img src="https://img.shields.io/badge/LiveKit-1F1F1F?style=flat-square"/> <img src="https://img.shields.io/badge/Function%20Calling-412991?style=flat-square"/> <img src="https://img.shields.io/badge/TTS-0078D4?style=flat-square"/>
+      <sub>LiveKit · Function calling · TTS · Telephony</sub>
     </td>
   </tr>
 </table>
 
-<p align="center"><b>Across both airlines</b></p>
+### How the IndiGo agent works
 
-<table align="center">
-  <tr>
-    <td align="center" width="200"><h2>500+</h2>concurrent voice calls</td>
-    <td align="center" width="200"><h2>20K+</h2>AI conversations a day</td>
-    <td align="center" width="200"><h2>~600 ms</h2>caller stops → agent replies</td>
-    <td align="center" width="200"><h2>EN · HI · more</h2>multilingual</td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/indigo-voicebot-dark.svg">
+  <img src="assets/indigo-voicebot-light.svg" alt="IndiGo voice agent architecture: caller, Genesys Cloud, voice server, realtime speech model, tools, hand-off, monitoring and post-call steps" width="100%">
+</picture>
 
-### 🎙️ How these voice agents work
+### Call workflow
 
-<p align="center">
-  <img src="https://img.shields.io/badge/📞%20Caller-1F1F1F?style=for-the-badge"/>
-  ➜
-  <img src="https://img.shields.io/badge/Telephony-SIP%20·%20LiveKit%20·%20Genesys-5B2EFF?style=for-the-badge"/>
-  ➜
-  <img src="https://img.shields.io/badge/VAD-Turn%20Detection-6A3BFF?style=for-the-badge"/>
-  <br/><br/>
-  ➜
-  <img src="https://img.shields.io/badge/Streaming%20ASR-Fine--tuned%20STT-4F6BFF?style=for-the-badge"/>
-  ➜
-  <img src="https://img.shields.io/badge/LLM%20Agent-Function%20Calling-3B82F6?style=for-the-badge"/>
-  ⇄
-  <img src="https://img.shields.io/badge/Airline%20APIs-PNR%20·%20Flights%20·%20FAQ-1E9BFF?style=for-the-badge"/>
-  <br/><br/>
-  ➜
-  <img src="https://img.shields.io/badge/Streaming%20TTS-Fine--tuned%20Voices-00B4FF?style=for-the-badge"/>
-  ➜
-  <img src="https://img.shields.io/badge/🔊%20Reply-~600%20ms-00C6FF?style=for-the-badge"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/indigo-workflow-dark.svg">
+  <img src="assets/indigo-workflow-light.svg" alt="IndiGo voice agent call workflow: call flags, booking sub-cases, PNR verification, WhatsApp fallback, hand-offs and routing rules" width="100%">
+</picture>
 
 ---
 

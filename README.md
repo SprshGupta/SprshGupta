@@ -20,11 +20,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Data Scientist at Whilter.AI** in Gurugram, with **2+ years** across **Generative AI, Voice AI and Machine Learning**. I build production AI: real-time voice agents, fine-tuned speech and language models, and LLMs served on GPUs at scale.
+**Data Scientist (2+ years) at Whilter.AI**, focused on **production voice AI and LLM systems**.
 
-My biggest work so far is **real-time voice AI for two major airlines**. These agents pick up live customer calls, talk in English and Hindi, look up bookings, flight status, baggage and refunds through tool calls, and hand over to a human agent when needed. In production they handle **500+ concurrent calls** and **20,000+ conversations a day**, replying in about **600 ms**.
-
-Right now I'm going deeper on **fine-tuning and serving**: multilingual speech models, small domain LLMs with LoRA, and large open-source LLMs on H200 GPUs with vLLM.
+- 🚀 Shipped **real-time voice agents for two major airlines**: **500+ concurrent calls**, **20K+ conversations a day**, **~600 ms** replies
+- 🎯 Fine-tune **STT, TTS and domain LLMs** (LoRA / PEFT)
+- ⚡ Serve a **70B open-source LLM on NVIDIA H200** (vLLM)
 
 **What I work on:**
 

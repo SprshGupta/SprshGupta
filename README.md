@@ -54,9 +54,7 @@ sparsh = {
         <li>Hand-off to a human queue, with hold music while tools run</li>
         <li>Interruption handling, turn detection and noise suppression</li>
       </ul>
-      <img src="https://img.shields.io/badge/Genesys%20AudioHook-FF4F1F?style=flat-square"/> <img src="https://img.shields.io/badge/Azure%20Voice%20Live-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/> <img src="https://img.shields.io/badge/Pipecat-6C47FF?style=flat-square"/>
-      <br/><br/>
-      <a href="https://github.com/SprshGupta/Indigo-Websocket-Voicebot"><b>View the code →</b></a>
+      <img src="https://img.shields.io/badge/Genesys%20AudioHook-FF4F1F?style=flat-square"/> <img src="https://img.shields.io/badge/Realtime%20Model-0078D4?style=flat-square"/> <img src="https://img.shields.io/badge/Pipecat-6C47FF?style=flat-square"/>
     </td>
     <td width="50%" valign="top">
       <p><img src="https://img.shields.io/badge/Saudia%20Airlines-006C35?style=for-the-badge&logoColor=white" alt="Saudia Airlines"/> <img src="https://img.shields.io/badge/live-in%20production-2EA043?style=for-the-badge" alt="In production"/></p>
@@ -66,9 +64,7 @@ sparsh = {
         <li>Fine-tuned speech models for natural, multilingual replies</li>
         <li>Semantic turn detection, DTMF and real-time telephony integration</li>
       </ul>
-      <img src="https://img.shields.io/badge/LiveKit-1F1F1F?style=flat-square"/> <img src="https://img.shields.io/badge/Function%20Calling-412991?style=flat-square"/> <img src="https://img.shields.io/badge/Azure%20TTS-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/code-coming%20soon-orange?style=flat-square" alt="coming soon"/>
+      <img src="https://img.shields.io/badge/LiveKit-1F1F1F?style=flat-square"/> <img src="https://img.shields.io/badge/Function%20Calling-412991?style=flat-square"/> <img src="https://img.shields.io/badge/TTS-0078D4?style=flat-square"/>
     </td>
   </tr>
 </table>
@@ -127,15 +123,15 @@ sparsh = {
   <tr>
     <td width="50%" valign="top">
       <h3>🎙️ <a href="https://github.com/SprshGupta/Live_Voicebot_Uniweave">Live Voicebot</a></h3>
-      Multi-tenant phone voice agent. Each tenant's prompt, voice and tools are loaded from Redis at call time, and it runs on Ultravox or Azure Realtime speech-to-speech models.
+      Multi-tenant phone voice agent. Each tenant's prompt, voice and tools are loaded from Redis at call time, and it runs on Ultravox or other realtime speech-to-speech models.
       <br/><br/>
       <img src="https://img.shields.io/badge/LiveKit-1F1F1F?style=flat-square"/> <img src="https://img.shields.io/badge/SIP-555?style=flat-square"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
       <h3>☎️ <a href="https://github.com/SprshGupta/Voicebot">Pipecat Voicebot</a></h3>
-      Hinglish customer-support bot: a self-hosted Ultravox speech-LLM with tool calling, Azure TTS, Smart-Turn detection and a Genesys AudioHook bridge.
+      Hinglish customer-support bot: a self-hosted Ultravox speech-LLM with tool calling, TTS, Smart-Turn detection and a Genesys AudioHook bridge.
       <br/><br/>
-      <img src="https://img.shields.io/badge/Pipecat-6C47FF?style=flat-square"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Azure%20TTS-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Pipecat-6C47FF?style=flat-square"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/TTS-0078D4?style=flat-square"/>
     </td>
   </tr>
   <tr>
@@ -211,10 +207,6 @@ sparsh = {
 </p>
 
 ---
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SprshGupta&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
 
 <p align="center">
   <i>Always happy to talk Voice AI, LLM agents and speech models, so feel free to reach out!</i>
